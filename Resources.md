@@ -9,3 +9,4 @@
 # JavaScript cooperation
 * [JavaScript interoperability | Dart](https://webdev.dartlang.org/guides/web-programming#js-interop)
 * [Calling JavaScript from Dart | StackOverflow](https://stackoverflow.com/questions/13845528/calling-javascript-from-dart)
+* [JavaScript dependency | Dart](https://pub.dartlang.org/packages/js)
