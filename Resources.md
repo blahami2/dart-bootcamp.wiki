@@ -1,1 +1,2 @@
 * [Spring Boot + Dart + Angular2 | GitHub | borysn](https://github.com/borysn/sba2_starter)
+* [Spring Boot + Maven + Dart | StackOverflow](https://stackoverflow.com/questions/28681677/dart-with-maven-in-spring-boot-app)
